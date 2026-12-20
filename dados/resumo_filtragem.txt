@@ -1,0 +1,31 @@
+ETAPAS DA FILTRAGEM
+1. Anúncios coletados (únicos): 608104
+2. Classificação pelo campo 'Pago por':
+     campanha: 432303
+     outro: 167830
+     sem identificação: 7971
+3. Amostra: 100 anúncios de campanha com maior alcance no Brasil, no máximo 5 por anunciante (42 anunciantes)
+4. Anúncios da amostra com detalhes completos: 100
+
+CRITÉRIOS DE TRANSPARÊNCIA (amostra)
+  informa_pago_por: 100 de 100 (100%)
+  identifica_campanha: 100 de 100 (100%)
+  cnpj_visivel_no_pago_por: 18 de 100 (18%)
+  informa_gasto: 100 de 100 (100%)
+  informa_impressoes: 100 de 100 (100%)
+  informa_alcance: 100 de 100 (100%)
+  mostra_publico_atingido: 100 de 100 (100%)
+  mostra_publico_alvo: 100 de 100 (100%)
+  segmenta_idade: 3 de 100 (3%)
+  segmenta_genero: 3 de 100 (3%)
+  segmenta_local: 100 de 100 (100%)
+  exclui_locais: 2 de 100 (2%)
+  entrega_concentrada_genero: 25 de 100 (25%)
+
+PÚBLICO EFETIVAMENTE ATINGIDO (média da amostra, distribuição informada pela Meta)
+  mulheres: 55.6% | homens: 42.9%
+  pessoas de 18 a 34 anos: 61.0%
+  participação da região principal no alcance: 85.0%
+  anunciantes distintos na amostra: 42
+
+Tipos de local usados na segmentação: Counter({'regions': 69, 'countries': 16, 'MUNICIPALITY': 11, 'CITY': 8, 'NEIGHBORHOOD': 1})

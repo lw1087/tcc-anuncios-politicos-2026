@@ -1,0 +1,10 @@
+# nunca publicar
+token.txt
+__pycache__/
+# dados brutos e planilhas com nomes de anunciantes
+dados/anuncios_brutos.jsonl
+dados/anuncios.csv
+dados/amostra_detalhes.jsonl
+dados/amostra_top100.csv
+dados/conferencia_outros30.csv
+dados/progresso.json

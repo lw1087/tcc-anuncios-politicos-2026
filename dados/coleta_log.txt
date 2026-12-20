@@ -1,0 +1,6 @@
+Planilhas geradas em (UTC): 2026-12-15T18:35:19.669212+00:00
+Endpoint: graph.facebook.com/v27.0/ads_archive
+Parâmetros: ad_type=POLITICAL_AND_ISSUE_ADS, ad_reached_countries=BR, ad_active_status=ALL, ad_delivery_date_min=2026-09-27, ad_delivery_date_max=2026-10-03
+  2026-09-27: 280500 registros, concluído=False
+  semana: 608104 registros, concluído=True
+Registros brutos: 908604; anúncios únicos: 608104
